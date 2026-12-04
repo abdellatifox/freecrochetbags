@@ -1,102 +1,128 @@
 ---
 title: "Crochet Under-Bed Storage Basket Pattern for Beginners"
-excerpt: "A free, beginner-friendly pattern for a stylish under-bed storage basket with a pull strap. Perfect for organizing items while adding a crochet touch."
+excerpt: "A free crochet under-bed storage basket pattern with straightforward construction and clear steps. Ideal for keeping your space organized."
 category: "home-decor"
 cover: "/images/patterns/crochet-under-bed-storage-basket-pattern-for-beginners.jpg"
-publishDate: 2026-10-25
+publishDate: 2026-12-04
 featured: false
 draft: false
-difficulty: "intermediate"
-hook: "8 mm (L-11)"
+difficulty: "easy"
+hook: "8 mm (L)"
 yarnWeight: "Bulky (5)"
-yardage: "about 360 yards of Color A and 180 yards of Color B"
-gauge: "8 sc and 8 rows = 10 cm"
-time: "approx. 6 hours"
-sizes: ["71 × 36 × 25 cm (28 × 14 × 10 in)"]
-stitches: ["ch", "sl st", "sc", "inc", "dec"]
-materials: ["Bulky cotton yarn, natural – 360 yards", "Bulky cotton yarn, dusty blue – 180 yards", "8 mm (L-11) crochet hook", "Yarn needle", "Scissors", "Stitch markers", "Measuring tape"]
-colors: ["natural", "dusty blue"]
-tags: ["storage basket", "crochet", "intermediate"]
+yardage: "about 1000 yards"
+gauge: "8 sc and 7 rows = 10 cm"
+time: "7 hours"
+sizes: ["91 × 30.5 × 30.5 cm (36 × 12 × 12 in)"]
+stitches: ["ch", "sl st", "sc"]
+materials: ["100% Cotton yarn, Natural White – about 700 yards", "100% Cotton yarn, Charcoal Gray – about 300 yards", "8 mm (L) crochet hook", "6 mm (J) crochet hook", "Tapestry needle", "Scissors", "Pins", "Blocking tools", "Plastic canvas or cardboard for base (if desired)", "Sturdy cotton or linen fabric for lining – 1 yard", "Stiff interfacing – 1 yard", "Heavy-duty sewing thread"]
+colors: ["Natural White", "Charcoal Gray"]
+tags: ["storage basket", "crochet", "beginner"]
 ---
 
-This crochet under-bed storage basket pattern makes a spacious and stylish solution for organizing items under your bed. With a pull strap for easy access, this basket is functional and enjoyable to make. You'll be using basic stitches, including single crochet and slip stitches, which makes this project great fun for intermediate crocheters.
+This crochet under-bed storage basket pattern makes a functional and stylish solution for organizing your space. The Under Slide is designed to fit snugly under your bed, perfect for storing blankets, toys, or seasonal clothing. With its easy-to-follow instructions and basic stitches like single crochet, this project is enjoyable and rewarding.
 
-This pattern is perfect for anyone looking to declutter their space while learning to crochet larger projects. You'll gain experience with shaping and working in continuous rounds, which are both essential skills in your crochet journey.
+Whether you're a beginner looking to improve your skills or someone needing extra storage, you'll find this pattern accessible and practical. Let's get started!
 
 ## Why You'll Love This Under-Bed Storage Basket
-- Spacious design – holds plenty of items, ideal for organizing toys, linens, or storage.
-- Convenient pull strap – easily access your items from under your bed without strain.
-- Stylish addition – enhances your room's decor while keeping things neat and tidy.
-- Quick project – completes in approximately 6 hours, making it a satisfying make.
+- Space-saving design – fits perfectly under your bed for out-of-sight storage.
+- Easy construction – utilizes simple crochet stitches, making it perfect for beginners.
+- Customizable colors – create a unique look by choosing your favorite color combinations.
+- Practical use – thanks to the pull strap, you can easily access and move the basket.
 
 ## Is This Pattern Good for Beginners?
-Yes! While this pattern is categorized as intermediate, you’ll grasp essential techniques that are great for expanding your skills. The use of basic stitches and the step-by-step instructions will help you feel confident as you create.
+Yes! This pattern uses basic stitches like single crochet and teaches you about increasing and decreasing, which are great skills to develop as you crochet.
 
 ## Crochet Abbreviations (US Terms)
 - ch – chain
 - sc – single crochet
 - sl st – slip stitch
 - st(s) – stitch(es)
-- inc – increase (2 sc in the same stitch)
+- rep – repeat
+- inc – increase (2 sc in the same st)
 - dec – decrease (sc two stitches together)
 
 ## Size and Gauge
-- **Finished Size:** Approximately 71 × 36 × 25 cm (28 × 14 × 10 in)
-- **Gauge:** 8 sc and 8 rows = 10 cm (4 in)
-
-Make sure to check your gauge before starting. This will help ensure that your basket turns out the right size.
+- Finished size: 91 × 30.5 × 30.5 cm (36 × 12 × 12 in)
+- Gauge: 8 sc and 7 rows = 10 cm (4 in)
+- To check the gauge, measure a square of 10 cm and count your stitches and rows. Adjust your hook size if needed.
 
 ## Step 1: Making the Basket Body
-The basket body is worked in rounds.  
-1. **Round 1:** Ch 4, make a ring with sl st in first ch. (1 st)  
-2. **Round 2:** Ch 1, 6 sc into the ring. (6 sc)  
-3. **Round 3:** Ch 1, (inc) 6 times around. (12 sc)  
-4. **Round 4:** Ch 1, (1 sc, inc) 6 times around. (18 sc)  
-5. **Round 5:** Ch 1, (2 sc, inc) 6 times around. (24 sc)  
-6. **Round 6:** Ch 1, (3 sc, inc) 6 times around. (30 sc)  
-7. **Round 7:** Ch 1, (4 sc, inc) 6 times around. (36 sc)  
-8. **Round 8:** Ch 1, (5 sc, inc) 6 times around. (42 sc)  
-9. **Rounds 9–25:** Ch 1, sc in each st around. (42 sc)  
-10. **Round 26:** Ch 1, (5 sc, dec) 6 times around. (36 sc)  
-11. **Round 27:** Ch 1, (4 sc, dec) 6 times around. (30 sc)  
-12. **Round 28:** Ch 1, (3 sc, dec) 6 times around. (24 sc)  
+The basket body is crocheted in rows.
 
-## Step 2: Pull Strap
-The pull strap is worked in rows.  
-13. **Row 29:** Ch 1, (2 sc, dec) 6 times around. (18 sc)  
-14. **Row 30:** Ch 1, (1 sc, dec) 6 times around. (12 sc)  
-15. **Row 31:** Ch 1, dec around. (6 sc)  
-16. Fasten off, leaving a long tail for sewing.
+1. **Foundation Row:** Ch 50, sc in the second ch from the hook and in each ch across. (49 sts)
+2. **Row 1:** Ch 1, turn, sc in each st across. (49 sts)
+3. **Row 2–10:** Repeat Row 1. (49 sts each row)
+4. **Row 11:** Ch 1, turn, (sc in the next 9 sts, inc in the next st) repeat to the end. (54 sts)
+5. **Row 12–20:** Ch 1, turn, sc in each st across. (54 sts each row)
+6. **Row 21:** Ch 1, turn, (sc in the next 10 sts, inc in the next st) repeat to the end. (60 sts)
+7. **Row 22–30:** Ch 1, turn, sc in each st across. (60 sts each row)
+8. **Row 31:** Ch 1, turn, (sc in the next 11 sts, inc in the next st) repeat to the end. (66 sts)
+9. **Row 32–40:** Ch 1, turn, sc in each st across. (66 sts each row)
+10. **Row 41:** Ch 1, turn, (sc in the next 12 sts, inc in the next st) repeat to the end. (72 sts)
+11. **Row 42–50:** Ch 1, turn, sc in each st across. (72 sts each row)
+12. **Row 51:** Ch 1, turn, (sc in the next 36 sts, dec over the next 2 sts) repeat to the end. (70 sts)
+13. **Row 52:** Ch 1, turn, sc in each st across. (70 sts)
+14. **Row 53:** Ch 1, turn, (sc in the next 35 sts, dec over the next 2 sts) repeat to the end. (68 sts)
+15. **Row 54–62:** Ch 1, turn, sc in each st across. (68 sts each row)
+16. **Row 63:** Ch 1, turn, (sc in the next 34 sts, dec over the next 2 sts) repeat to the end. (66 sts)
+17. **Row 64:** Ch 1, turn, sc in each st across. (66 sts)
+18. **Row 65:** Ch 1, turn, (sc in the next 33 sts, dec over the next 2 sts) repeat to the end. (64 sts)
+19. **Row 66–74:** Ch 1, turn, sc in each st across. (64 sts each row)
+20. **Row 75:** Ch 1, turn, (sc in the next 32 sts, dec over the next 2 sts) repeat to the end. (62 sts)
+21. **Row 76:** Ch 1, turn, sc in each st across. (62 sts)
+22. **Row 77:** Ch 1, turn, (sc in the next 31 sts, dec over the next 2 sts) repeat to the end. (60 sts)
+23. **Row 78–86:** Ch 1, turn, sc in each st across. (60 sts each row)
+24. **Row 87:** Ch 1, turn, (sc in the next 30, dec over the next 2 sts) repeat to the end. (58 sts)
+25. **Row 88:** Ch 1, turn, sc in each st across. (58 sts)
+26. **Row 89:** Ch 1, turn, (sc in the next 29, dec over the next 2 sts) repeat to the end. (56 sts)
+27. **Row 90–98:** Ch 1, turn, sc in each st across. (56 sts each row)
+28. **Row 99:** Ch 1, turn, (sc in the next 28, dec over the next 2 sts) repeat to the end. (54 sts)
+29. **Row 100:** Ch 1, turn, sc in each st across. (54 sts)
 
-## Step 3: Assembly
-- Fold the top edge of the basket to create a finished border. Slip stitch the cut edge neatly along the top.  
-- Attach the pull strap to the center of one longer side of the basket using the long tail from your last round. Sew securely.  
-- Optional: Sew a button onto the strap for embellishment.  
+## Step 2: Crochet the Pull Strap
+The pull strap is made separately.
 
-## Beginner Tips for a Neat Basket
-- Use stitch markers to track your rounds and avoid losing count.
-- Remember to keep your tension even throughout to maintain a consistent shape.
-- Regularly check your gauge to ensure your basket will fit as expected.
+1. **Foundation Row:** With Charcoal Gray yarn, ch 30.
+2. **Row 1:** Sc in the second ch from the hook and in each ch across. (29 sts)
+3. **Row 2–6:** Ch 1, turn, sc in each st across. (29 sts each row)
+4. **Finish:** Fasten off, leaving a long tail for sewing.
+
+## How to Join Your Pieces
+- To form the basket's shape, fold the height (30.5 cm) and use slip stitches to join the side edges together.
+
+## Adding the Base
+- Cut a piece of plastic canvas or cardboard to fit the dimensions (30.5 × 91.5 cm) and place it inside for stability.
+
+## Strap Attachment
+- Use the long tail from the pull strap to securely sew it onto one end of the basket.
+
+## Finishing Tip: Weave Ends Neatly
+- Cut fabric to 96.5 × 33 cm (allowing fold-over and seam allowance) and sew it with stiff interfacing for added shape. Insert it into the basket, and don’t forget to weave in all ends.
+
+## Beginner Tips
+- Keep your stitches loose – this makes it easier to work and prevents tearing the fabric.
+- Use stitch markers – they can help you keep track of where to increase or decrease.
+- Check your size as you go – consistent measurements will help avoid mistakes.
 
 ## Common Mistakes (and How to Fix Them)
-- "My basket is too small." – Check your gauge; if it's off, adjust your hook size.
-- "The stitches are loose." – Ensure your tension is consistent as you crochet your rounds.
-- "There are gaps in my basket." – Pull tight at the joining stitches to avoid holes between rounds.
+- My basket is misshapen. – This could be due to uneven tension. Try to keep your tension consistent throughout the project.
+- I lost track of my stitch count. – It happens! It's helpful to count your stitches at the end of each row.
+- The pull strap is too short. – If you want a longer strap, just add more chains in your foundation row.
 
-## How to Care for Your Basket
-Hand wash in cool water and lay flat to dry. Avoid ironing, as this can distort the shape of your basket.
+## How to Care for Your Under-Bed Storage Basket
+To keep your basket looking great, hand wash it in cold water and lay it flat to dry. Avoid machine washing to maintain its shape.
 
-## FAQ
+### FAQ
 ### Can I customize the size?
-Yes! You can add or subtract rounds to make it larger or smaller. Just remember that changing the size will affect the amount of yarn needed.
+Yes! You can adjust the initial chain length for a bigger or smaller basket. Just keep the proportions in mind for the row increases.
 
-### What other colors can I use?
-Feel free to experiment with different yarn colors for a personalized look. Just make sure to choose colors that work well together!
+### What yarn can I use instead?
+Feel free to substitute with another bulky yarn, but make sure to check the gauge to maintain the right size.
 
-### How long will this take to make?
-The total estimated time is about 6 hours, including the basket body, pull strap, and finishing touches.
+### How long will it take to finish?
+Expect to spend about 7 hours total, with around 6 hours on the basket body and 1 hour on the strap.
 
-This basket will help keep your space tidy while adding a touch of crochet charm! Want a matching set? Check out our crochet purse patterns or see all our free crochet bag patterns.
+Want a matching set? Check out our crochet purse patterns or see all our free crochet bag patterns.
 
 ![Crochet Under-Bed Storage Basket Pattern for Beginners](/images/patterns/crochet-under-bed-storage-basket-pattern-for-beginners-2.jpg)
 <p class="image-note"><small><em>Image shown for inspiration — your finished result may vary slightly.</em></small></p>
